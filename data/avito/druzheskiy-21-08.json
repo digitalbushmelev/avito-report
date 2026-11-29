@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-11-28T16:24:10.656595+05:00",
-  "api_point_balance": "14614",
+  "updated_at": "2026-11-29T16:34:01.200542+05:00",
+  "api_point_balance": "14543",
   "period": {
-    "start": "2026-08-30",
-    "end": "2026-11-27"
+    "start": "2026-08-31",
+    "end": "2026-11-28"
   },
   "campaign": {
     "id": "400904549",
@@ -16,13 +16,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-08-30",
-      "impressions": 33.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-08-31",
       "impressions": 66.0,
@@ -304,13 +297,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-08-30",
-          "impressions": 33.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-08-31",
           "impressions": 66.0,
           "clicks": 0.0,
@@ -584,7 +570,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 28458.0,
+      "impressions": 28425.0,
       "clicks": 43.0,
       "spend": 301.0,
       "bonus_spend": 0.0
@@ -596,13 +582,6 @@
       "label": "2е ПВ 376 476 ₽ ₽",
       "group_id": "804938235201",
       "daily": [
-        {
-          "date": "2026-08-30",
-          "impressions": 33.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-08-31",
           "impressions": 66.0,
@@ -863,7 +842,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 14444.0,
+      "impressions": 14411.0,
       "clicks": 25.0,
       "spend": 175.0,
       "bonus_spend": 0.0
