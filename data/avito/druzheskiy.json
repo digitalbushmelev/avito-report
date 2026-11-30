@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-11-29T16:34:03.503786+05:00",
-  "api_point_balance": "14503",
+  "updated_at": "2026-11-30T17:59:18.014204+05:00",
+  "api_point_balance": "14929",
   "period": {
-    "start": "2026-08-31",
-    "end": "2026-11-28"
+    "start": "2026-09-01",
+    "end": "2026-11-29"
   },
   "campaign": {
     "id": "843568278",
@@ -19,7 +19,7 @@
   },
   "daily": [
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "impressions": 0.0,
       "clicks": 0.0,
       "spend": 0.0,
