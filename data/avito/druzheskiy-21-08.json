@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-04T21:39:42.657865+05:00",
-  "api_point_balance": "14685",
+  "updated_at": "2026-12-05T16:31:30.517411+05:00",
+  "api_point_balance": "14614",
   "period": {
-    "start": "2026-09-05",
-    "end": "2026-12-03"
+    "start": "2026-09-06",
+    "end": "2026-12-04"
   },
   "campaign": {
     "id": "400904549",
@@ -16,13 +16,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-05",
-      "impressions": 319.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-06",
       "impressions": 1297.0,
@@ -262,13 +255,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-05",
-          "impressions": 319.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-06",
           "impressions": 1297.0,
           "clicks": 5.0,
@@ -500,7 +486,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 24509.0,
+      "impressions": 24190.0,
       "clicks": 38.0,
       "spend": 266.0,
       "bonus_spend": 0.0
@@ -512,13 +498,6 @@
       "label": "2е ПВ 376 476 ₽ ₽",
       "group_id": "804938235201",
       "daily": [
-        {
-          "date": "2026-09-05",
-          "impressions": 154.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-06",
           "impressions": 654.0,
@@ -737,7 +716,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 12304.0,
+      "impressions": 12150.0,
       "clicks": 22.0,
       "spend": 154.0,
       "bonus_spend": 0.0
@@ -747,13 +726,6 @@
       "label": "3е ПВ 657 000 ₽",
       "group_id": "804938235201",
       "daily": [
-        {
-          "date": "2026-09-05",
-          "impressions": 165.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-06",
           "impressions": 643.0,
@@ -986,7 +958,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 12205.0,
+      "impressions": 12040.0,
       "clicks": 16.0,
       "spend": 112.0,
       "bonus_spend": 0.0
