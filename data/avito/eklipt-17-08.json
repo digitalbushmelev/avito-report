@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-08T18:57:57.373430+05:00",
-  "api_point_balance": "14959",
+  "updated_at": "2026-12-09T20:58:31.606297+05:00",
+  "api_point_balance": "14888",
   "period": {
-    "start": "2026-09-09",
-    "end": "2026-12-07"
+    "start": "2026-09-10",
+    "end": "2026-12-08"
   },
   "campaign": {
     "id": "712319035",
@@ -17,13 +17,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-09",
-      "impressions": 235.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-10",
       "impressions": 81.0,
@@ -270,13 +263,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-09",
-          "impressions": 235.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-10",
           "impressions": 81.0,
           "clicks": 0.0,
@@ -515,7 +501,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 38467.0,
+      "impressions": 38232.0,
       "clicks": 78.0,
       "spend": 546.0,
       "bonus_spend": 0.0
@@ -527,13 +513,6 @@
       "label": "2К с ПВ 395 639 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-09",
-          "impressions": 53.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-10",
           "impressions": 19.0,
@@ -745,7 +724,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 6830.0,
+      "impressions": 6777.0,
       "clicks": 9.0,
       "spend": 63.0,
       "bonus_spend": 0.0
@@ -755,13 +734,6 @@
       "label": "2К с ПВ 378 522 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-09",
-          "impressions": 38.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-10",
           "impressions": 14.0,
@@ -980,7 +952,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 11076.0,
+      "impressions": 11038.0,
       "clicks": 26.0,
       "spend": 182.0,
       "bonus_spend": 0.0
@@ -990,13 +962,6 @@
       "label": "2Е со скидкой 790 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-09",
-          "impressions": 52.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-10",
           "impressions": 13.0,
@@ -1208,7 +1173,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 7226.0,
+      "impressions": 7174.0,
       "clicks": 11.0,
       "spend": 77.0,
       "bonus_spend": 0.0
@@ -1218,13 +1183,6 @@
       "label": "2Е со скидкой 820 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-09",
-          "impressions": 44.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-10",
           "impressions": 19.0,
@@ -1464,7 +1422,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 6737.0,
+      "impressions": 6693.0,
       "clicks": 15.0,
       "spend": 105.0,
       "bonus_spend": 0.0
@@ -1474,13 +1432,6 @@
       "label": "2Е со скидкой 900 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-09",
-          "impressions": 48.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-10",
           "impressions": 16.0,
@@ -1692,7 +1643,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 6598.0,
+      "impressions": 6550.0,
       "clicks": 17.0,
       "spend": 119.0,
       "bonus_spend": 0.0
