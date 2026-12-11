@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-10T22:45:22.061878+05:00",
-  "api_point_balance": "14847",
+  "updated_at": "2026-12-12T00:02:36.958222+05:00",
+  "api_point_balance": "14776",
   "period": {
-    "start": "2026-09-11",
-    "end": "2026-12-09"
+    "start": "2026-09-13",
+    "end": "2026-12-11"
   },
   "campaign": {
     "id": "169876098",
@@ -16,20 +16,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-11",
-      "impressions": 1796.0,
-      "clicks": 3.0,
-      "spend": 21.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "date": "2026-09-12",
-      "impressions": 3610.0,
-      "clicks": 3.0,
-      "spend": 21.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-13",
       "impressions": 3721.0,
@@ -248,20 +234,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-11",
-          "impressions": 1796.0,
-          "clicks": 3.0,
-          "spend": 21.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-12",
-          "impressions": 3610.0,
-          "clicks": 3.0,
-          "spend": 21.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-13",
           "impressions": 3721.0,
           "clicks": 3.0,
@@ -472,9 +444,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 83428.0,
-      "clicks": 105.0,
-      "spend": 735.0,
+      "impressions": 78022.0,
+      "clicks": 99.0,
+      "spend": 693.0,
       "bonus_spend": 0.0
     }
   ],
@@ -485,20 +457,6 @@
       "group_id": "682737817804",
       "daily": [
         {
-          "date": "2026-09-11",
-          "impressions": 1796.0,
-          "clicks": 3.0,
-          "spend": 21.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-12",
-          "impressions": 3610.0,
-          "clicks": 3.0,
-          "spend": 21.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-13",
           "impressions": 3721.0,
           "clicks": 3.0,
@@ -709,9 +667,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 83428.0,
-      "clicks": 105.0,
-      "spend": 735.0,
+      "impressions": 78022.0,
+      "clicks": 99.0,
+      "spend": 693.0,
       "bonus_spend": 0.0
     }
   ],
