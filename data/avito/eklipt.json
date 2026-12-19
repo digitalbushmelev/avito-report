@@ -1,7 +1,7 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-19T13:55:00.282566+05:00",
-  "api_point_balance": "14452",
+  "updated_at": "2026-12-19T20:40:59.743537+05:00",
+  "api_point_balance": "14381",
   "period": {
     "start": "2026-09-20",
     "end": "2026-12-18"
@@ -44,6 +44,26 @@
     }
   ],
   "creatives": [
+    {
+      "id": "538152421994733",
+      "label": "Легкий старт СТ 39,5",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "459104082086038",
+      "label": "Легкий старт 1К",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
     {
       "id": "190641889993437",
       "label": "Легкий старт 2Е",
@@ -97,26 +117,6 @@
     {
       "id": "371935217290411",
       "label": "Легкий старт СТ 27,5",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "538152421994733",
-      "label": "Легкий старт СТ 39,5",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "459104082086038",
-      "label": "Легкий старт 1К",
       "group_id": "675653145489",
       "daily": [],
       "impressions": 0.0,
