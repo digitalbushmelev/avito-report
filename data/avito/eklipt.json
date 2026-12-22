@@ -1,7 +1,7 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-22T01:03:55.041342+05:00",
-  "api_point_balance": "14878",
+  "updated_at": "2026-12-22T14:52:18.442473+05:00",
+  "api_point_balance": "14807",
   "period": {
     "start": "2026-09-23",
     "end": "2026-12-21"
@@ -45,46 +45,6 @@
   ],
   "creatives": [
     {
-      "id": "493229256269401",
-      "label": "2Е супер пв",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "203604784298396",
-      "label": "Легкий старт 2К",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "610373238380254",
-      "label": "2К супер пв",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "531004155625295",
-      "label": "3К супер пв",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
       "id": "371935217290411",
       "label": "Легкий старт СТ 27,5",
       "group_id": "675653145489",
@@ -117,6 +77,46 @@
     {
       "id": "190641889993437",
       "label": "Легкий старт 2Е",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "493229256269401",
+      "label": "2Е супер пв",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "203604784298396",
+      "label": "Легкий старт 2К",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "610373238380254",
+      "label": "2К супер пв",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "531004155625295",
+      "label": "3К супер пв",
       "group_id": "675653145489",
       "daily": [],
       "impressions": 0.0,
