@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-23T22:44:27.649245+05:00",
-  "api_point_balance": "14634",
+  "updated_at": "2026-12-24T14:53:16.386335+05:00",
+  "api_point_balance": "14563",
   "period": {
-    "start": "2026-09-24",
-    "end": "2026-12-22"
+    "start": "2026-09-25",
+    "end": "2026-12-23"
   },
   "campaign": {
     "id": "169876098",
@@ -16,13 +16,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-24",
-      "impressions": 160.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-25",
       "impressions": 129.0,
@@ -157,13 +150,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-24",
-          "impressions": 160.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-25",
           "impressions": 129.0,
           "clicks": 0.0,
@@ -290,7 +276,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 3129.0,
+      "impressions": 2969.0,
       "clicks": 5.0,
       "spend": 35.0,
       "bonus_spend": 0.0
@@ -303,13 +289,6 @@
       "group_id": "682737817804",
       "daily": [
         {
-          "date": "2026-09-24",
-          "impressions": 160.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-25",
           "impressions": 129.0,
           "clicks": 0.0,
@@ -436,7 +415,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 3129.0,
+      "impressions": 2969.0,
       "clicks": 5.0,
       "spend": 35.0,
       "bonus_spend": 0.0
