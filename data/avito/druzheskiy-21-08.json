@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-25T22:29:30.210789+05:00",
-  "api_point_balance": "14330",
+  "updated_at": "2026-12-26T14:27:54.883810+05:00",
+  "api_point_balance": "14259",
   "period": {
-    "start": "2026-09-26",
-    "end": "2026-12-24"
+    "start": "2026-09-27",
+    "end": "2026-12-25"
   },
   "campaign": {
     "id": "400904549",
@@ -16,13 +16,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-26",
-      "impressions": 296.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-27",
       "impressions": 927.0,
@@ -115,13 +108,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-26",
-          "impressions": 296.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-27",
           "impressions": 927.0,
           "clicks": 0.0,
@@ -206,7 +192,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 3789.0,
+      "impressions": 3493.0,
       "clicks": 5.0,
       "spend": 35.0,
       "bonus_spend": 0.0
@@ -214,105 +200,10 @@
   ],
   "creatives": [
     {
-      "id": "131879600314975",
-      "label": "2е ПВ 376 476 ₽ ₽",
-      "group_id": "804938235201",
-      "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 165.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-27",
-          "impressions": 461.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-28",
-          "impressions": 91.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-29",
-          "impressions": 43.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-30",
-          "impressions": 33.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-01",
-          "impressions": 1006.0,
-          "clicks": 1.0,
-          "spend": 7.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-02",
-          "impressions": 5.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-03",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-04",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-05",
-          "impressions": 1.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-06",
-          "impressions": 2.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        }
-      ],
-      "impressions": 1807.0,
-      "clicks": 1.0,
-      "spend": 7.0,
-      "bonus_spend": 0.0
-    },
-    {
       "id": "166614192084267",
       "label": "3е ПВ 657 000 ₽",
       "group_id": "804938235201",
       "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 131.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-27",
           "impressions": 466.0,
@@ -398,9 +289,90 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 1982.0,
+      "impressions": 1851.0,
       "clicks": 4.0,
       "spend": 28.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "131879600314975",
+      "label": "2е ПВ 376 476 ₽ ₽",
+      "group_id": "804938235201",
+      "daily": [
+        {
+          "date": "2026-09-27",
+          "impressions": 461.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-09-28",
+          "impressions": 91.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-09-29",
+          "impressions": 43.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-09-30",
+          "impressions": 33.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-01",
+          "impressions": 1006.0,
+          "clicks": 1.0,
+          "spend": 7.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-02",
+          "impressions": 5.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-03",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-04",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-05",
+          "impressions": 1.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-06",
+          "impressions": 2.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        }
+      ],
+      "impressions": 1642.0,
+      "clicks": 1.0,
+      "spend": 7.0,
       "bonus_spend": 0.0
     }
   ],

@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-25T22:29:30.563906+05:00",
-  "api_point_balance": "14320",
+  "updated_at": "2026-12-26T14:27:55.723450+05:00",
+  "api_point_balance": "14249",
   "period": {
-    "start": "2026-09-26",
-    "end": "2026-12-24"
+    "start": "2026-09-27",
+    "end": "2026-12-25"
   },
   "campaign": {
     "id": "712319035",
@@ -17,13 +17,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-26",
-      "impressions": 627.0,
-      "clicks": 1.0,
-      "spend": 7.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-27",
       "impressions": 1713.0,
@@ -151,13 +144,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-26",
-          "impressions": 627.0,
-          "clicks": 1.0,
-          "spend": 7.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-27",
           "impressions": 1713.0,
           "clicks": 4.0,
@@ -277,25 +263,120 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 14907.0,
-      "clicks": 33.0,
-      "spend": 231.0,
+      "impressions": 14280.0,
+      "clicks": 32.0,
+      "spend": 224.0,
       "bonus_spend": 0.0
     }
   ],
   "creatives": [
     {
-      "id": "965052936175116",
-      "label": "2К с ПВ 378 522 ₽",
+      "id": "645322669770645",
+      "label": "2К с ПВ 395 639 ₽",
       "group_id": "339765546535",
       "daily": [
         {
-          "date": "2026-09-26",
-          "impressions": 114.0,
+          "date": "2026-09-27",
+          "impressions": 337.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-09-28",
+          "impressions": 434.0,
           "clicks": 1.0,
           "spend": 7.0,
           "bonus_spend": 0.0
         },
+        {
+          "date": "2026-09-29",
+          "impressions": 479.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-09-30",
+          "impressions": 102.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-01",
+          "impressions": 591.0,
+          "clicks": 1.0,
+          "spend": 7.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-02",
+          "impressions": 4.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-03",
+          "impressions": 1.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-04",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-05",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-06",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-07",
+          "impressions": 1.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-08",
+          "impressions": 0.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        },
+        {
+          "date": "2026-10-09",
+          "impressions": 2.0,
+          "clicks": 0.0,
+          "spend": 0.0,
+          "bonus_spend": 0.0
+        }
+      ],
+      "impressions": 1951.0,
+      "clicks": 2.0,
+      "spend": 14.0,
+      "bonus_spend": 0.0
+    },
+    {
+      "id": "965052936175116",
+      "label": "2К с ПВ 378 522 ₽",
+      "group_id": "339765546535",
+      "daily": [
         {
           "date": "2026-09-27",
           "impressions": 359.0,
@@ -395,9 +476,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 6411.0,
-      "clicks": 18.0,
-      "spend": 126.0,
+      "impressions": 6297.0,
+      "clicks": 17.0,
+      "spend": 119.0,
       "bonus_spend": 0.0
     },
     {
@@ -405,13 +486,6 @@
       "label": "2Е со скидкой 790 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 144.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-27",
           "impressions": 304.0,
@@ -504,7 +578,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 2543.0,
+      "impressions": 2399.0,
       "clicks": 4.0,
       "spend": 28.0,
       "bonus_spend": 0.0
@@ -514,13 +588,6 @@
       "label": "2Е со скидкой 820 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 122.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-27",
           "impressions": 350.0,
@@ -641,7 +708,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 2083.0,
+      "impressions": 1961.0,
       "clicks": 5.0,
       "spend": 35.0,
       "bonus_spend": 0.0
@@ -651,13 +718,6 @@
       "label": "2Е со скидкой 900 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 130.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-27",
           "impressions": 363.0,
@@ -750,118 +810,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 1802.0,
+      "impressions": 1672.0,
       "clicks": 4.0,
       "spend": 28.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "645322669770645",
-      "label": "2К с ПВ 395 639 ₽",
-      "group_id": "339765546535",
-      "daily": [
-        {
-          "date": "2026-09-26",
-          "impressions": 117.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-27",
-          "impressions": 337.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-28",
-          "impressions": 434.0,
-          "clicks": 1.0,
-          "spend": 7.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-29",
-          "impressions": 479.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-09-30",
-          "impressions": 102.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-01",
-          "impressions": 591.0,
-          "clicks": 1.0,
-          "spend": 7.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-02",
-          "impressions": 4.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-03",
-          "impressions": 1.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-04",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-05",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-06",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-07",
-          "impressions": 1.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-08",
-          "impressions": 0.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
-        {
-          "date": "2026-10-09",
-          "impressions": 2.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        }
-      ],
-      "impressions": 2068.0,
-      "clicks": 2.0,
-      "spend": 14.0,
       "bonus_spend": 0.0
     }
   ],
