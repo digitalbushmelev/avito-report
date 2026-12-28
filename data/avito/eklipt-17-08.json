@@ -1,10 +1,10 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-28T15:53:51.046433+05:00",
-  "api_point_balance": "14959",
+  "updated_at": "2026-12-29T02:22:08.875324+05:00",
+  "api_point_balance": "14888",
   "period": {
-    "start": "2026-09-29",
-    "end": "2026-12-27"
+    "start": "2026-09-30",
+    "end": "2026-12-28"
   },
   "campaign": {
     "id": "712319035",
@@ -17,13 +17,6 @@
     "lead_date_to": ""
   },
   "daily": [
-    {
-      "date": "2026-09-29",
-      "impressions": 2235.0,
-      "clicks": 5.0,
-      "spend": 35.0,
-      "bonus_spend": 0.0
-    },
     {
       "date": "2026-09-30",
       "impressions": 492.0,
@@ -130,13 +123,6 @@
       "group_id": "",
       "daily": [
         {
-          "date": "2026-09-29",
-          "impressions": 2235.0,
-          "clicks": 5.0,
-          "spend": 35.0,
-          "bonus_spend": 0.0
-        },
-        {
           "date": "2026-09-30",
           "impressions": 492.0,
           "clicks": 0.0,
@@ -235,9 +221,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 10395.0,
-      "clicks": 27.0,
-      "spend": 189.0,
+      "impressions": 8160.0,
+      "clicks": 22.0,
+      "spend": 154.0,
       "bonus_spend": 0.0
     }
   ],
@@ -247,13 +233,6 @@
       "label": "2К с ПВ 395 639 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-29",
-          "impressions": 479.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-30",
           "impressions": 102.0,
@@ -325,7 +304,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 1180.0,
+      "impressions": 701.0,
       "clicks": 1.0,
       "spend": 7.0,
       "bonus_spend": 0.0
@@ -335,13 +314,6 @@
       "label": "2К с ПВ 378 522 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-29",
-          "impressions": 438.0,
-          "clicks": 2.0,
-          "spend": 14.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-30",
           "impressions": 84.0,
@@ -420,9 +392,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 5495.0,
-      "clicks": 16.0,
-      "spend": 112.0,
+      "impressions": 5057.0,
+      "clicks": 14.0,
+      "spend": 98.0,
       "bonus_spend": 0.0
     },
     {
@@ -430,13 +402,6 @@
       "label": "2Е со скидкой 790 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-29",
-          "impressions": 456.0,
-          "clicks": 0.0,
-          "spend": 0.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-30",
           "impressions": 100.0,
@@ -508,7 +473,7 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 1677.0,
+      "impressions": 1221.0,
       "clicks": 3.0,
       "spend": 21.0,
       "bonus_spend": 0.0
@@ -518,13 +483,6 @@
       "label": "2Е со скидкой 820 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-29",
-          "impressions": 423.0,
-          "clicks": 1.0,
-          "spend": 7.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-30",
           "impressions": 92.0,
@@ -624,9 +582,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 1183.0,
-      "clicks": 4.0,
-      "spend": 28.0,
+      "impressions": 760.0,
+      "clicks": 3.0,
+      "spend": 21.0,
       "bonus_spend": 0.0
     },
     {
@@ -634,13 +592,6 @@
       "label": "2Е со скидкой 900 000 ₽",
       "group_id": "339765546535",
       "daily": [
-        {
-          "date": "2026-09-29",
-          "impressions": 439.0,
-          "clicks": 2.0,
-          "spend": 14.0,
-          "bonus_spend": 0.0
-        },
         {
           "date": "2026-09-30",
           "impressions": 114.0,
@@ -712,9 +663,9 @@
           "bonus_spend": 0.0
         }
       ],
-      "impressions": 860.0,
-      "clicks": 3.0,
-      "spend": 21.0,
+      "impressions": 421.0,
+      "clicks": 1.0,
+      "spend": 7.0,
       "bonus_spend": 0.0
     }
   ],
