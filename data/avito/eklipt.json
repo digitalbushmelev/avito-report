@@ -1,7 +1,7 @@
 {
   "source": "Avito API",
-  "updated_at": "2026-12-31T15:15:05.158631+05:00",
-  "api_point_balance": "14523",
+  "updated_at": "2026-12-31T23:25:26.142777+05:00",
+  "api_point_balance": "14452",
   "period": {
     "start": "2026-10-02",
     "end": "2026-12-30"
@@ -44,6 +44,16 @@
     }
   ],
   "creatives": [
+    {
+      "id": "190641889993437",
+      "label": "Легкий старт 2Е",
+      "group_id": "675653145489",
+      "daily": [],
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "spend": 0.0,
+      "bonus_spend": 0.0
+    },
     {
       "id": "493229256269401",
       "label": "2Е супер пв",
@@ -107,16 +117,6 @@
     {
       "id": "459104082086038",
       "label": "Легкий старт 1К",
-      "group_id": "675653145489",
-      "daily": [],
-      "impressions": 0.0,
-      "clicks": 0.0,
-      "spend": 0.0,
-      "bonus_spend": 0.0
-    },
-    {
-      "id": "190641889993437",
-      "label": "Легкий старт 2Е",
       "group_id": "675653145489",
       "daily": [],
       "impressions": 0.0,
